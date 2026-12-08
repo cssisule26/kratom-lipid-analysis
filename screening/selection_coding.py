@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """Validate an already adjudicated private selection and export descriptive aggregates.
-This does not automatically select or code narratives; the original source-specific
-AI-assisted annotations are not distributed. See documentation/coding_protocol.md.
+This does not automatically select or code narratives.
 """
 import argparse,csv,json
 from collections import Counter
