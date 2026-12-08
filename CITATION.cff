@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Draft citation metadata: replace the author placeholder and repository URL before release."
+title: "Kratom and Lipid Metabolism: computational screening and aggregate analysis"
+type: software
+authors:
+  - family-names: "REPLACE_WITH_AUTHOR_FAMILY_NAME"
+    given-names: "REPLACE_WITH_AUTHOR_GIVEN_NAMES"
+version: "0.1.0"
+# repository-code: https://github.com/USERNAME/kratom-lipid-analysis

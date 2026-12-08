@@ -1,0 +1,116 @@
+{
+  "corpus": 4400292,
+  "posts": 362981,
+  "comments": 4037311,
+  "duplicates": 726558,
+  "malformed": 1,
+  "old_matches": 12023,
+  "expanded_matches": 20056,
+  "candidate_threads": 12129,
+  "context_records": 421491,
+  "author_thread_narratives": 231097,
+  "primary_candidates": 25657,
+  "other_context_not_uploaded": 205440,
+  "master_previous": 312,
+  "master_exact_keys_in_primary": 299,
+  "master_changed_author_text_vs_dec04_queue": 39,
+  "master_same_author_text_vs_dec04_queue": 260,
+  "master_missing_primary_archive_sourced": 1,
+  "manual_outside_scope": 12,
+  "new_or_changed_direct_medication": 841,
+  "focused_first_pass": {
+    "provisional include": 33,
+    "not selected in focused pass": 19,
+    "related event context": 4
+  },
+  "notes": "Reconciled primary candidate keys and author identifiers; earlier 312 records preserved, 101 selected additions merged. The final contextual queue was not supplied. AI-assisted selection and inherited coding require independent author verification.",
+  "source_review_scope": "All 841 assigned a selection disposition; not all individually full-text adjudicated. Conservative nonselection is not definitive exclusion.",
+  "selected_count": 413,
+  "new_selected": 101,
+  "distinct_author_clusters": 411,
+  "focused_queue_decisions": {
+    "Not selected in automated proximity triage": 404,
+    "Not selected in conservative excerpt triage": 154,
+    "Existing author; no additional event selected": 115,
+    "Selected": 101,
+    "Same author; no additional event selected": 30,
+    "Not selected in prior focused pass": 19,
+    "Same author; additional event not established": 10,
+    "Related context in prior focused pass": 4,
+    "Not selected after source-text review": 4
+  },
+  "new_explicit_kava_mention": [],
+  "new_by_subreddit": {
+    "r/kratom": 87,
+    "r/quittingkratom": 14
+  },
+  "by_subreddit": {
+    "r/kratom": 191,
+    "r/quittingkratom": 170,
+    "r/KratomKorner": 37,
+    "r/Quittingfeelfree": 6,
+    "r/Cholesterol": 4,
+    "r/Kratom_Info_Exchange": 3,
+    "r/KratomDeals": 2
+  },
+  "age_fields": 51,
+  "sex_fields": 50,
+  "main_count": 402,
+  "separate_count": 11,
+  "change_count": 112,
+  "status_count": 290,
+  "directions": {
+    "Favorable": 74,
+    "Unfavorable": 28,
+    "Mixed": 4,
+    "Stable": 3,
+    "Other/atypical": 3
+  },
+  "phase_table": {
+    "During use": {
+      "Favorable": 59,
+      "Unfavorable": 22,
+      "Mixed": 1,
+      "Stable": 2,
+      "Other/atypical": 3
+    },
+    "Taper/reduction": {
+      "Favorable": 4,
+      "Unfavorable": 0,
+      "Mixed": 0,
+      "Stable": 0,
+      "Other/atypical": 0
+    },
+    "After cessation": {
+      "Favorable": 7,
+      "Unfavorable": 2,
+      "Mixed": 0,
+      "Stable": 0,
+      "Other/atypical": 0
+    },
+    "Unclear": {
+      "Favorable": 4,
+      "Unfavorable": 3,
+      "Mixed": 0,
+      "Stable": 0,
+      "Other/atypical": 0
+    },
+    "Multiple phases": {
+      "Favorable": 0,
+      "Unfavorable": 1,
+      "Mixed": 3,
+      "Stable": 1,
+      "Other/atypical": 0
+    }
+  },
+  "statuses": {
+    "High/abnormal": 172,
+    "Normal": 62,
+    "Diagnosis/history": 30,
+    "Low/atypical": 10,
+    "Unclear": 4,
+    "Mixed/atypical": 1,
+    "Abnormal unspecified": 8,
+    "Numerical only": 3
+  }
+}
