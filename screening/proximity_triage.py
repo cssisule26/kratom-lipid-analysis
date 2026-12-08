@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 """Reference lexical ranking from the December 8 review; scores are not inclusion decisions.
-Input and output contain personal narratives. Keep both private.
 """
 import argparse, csv, re
 from pathlib import Path
