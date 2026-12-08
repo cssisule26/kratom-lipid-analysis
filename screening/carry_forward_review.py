@@ -1,8 +1,4 @@
 #!/usr/bin/env python3
-"""Compare an updated unified scan with the pre-rerun review ledger.
-Use exact author/thread identity and evidence fingerprint; never auto-merge into the master.
-Python standard library only. Human decisions remain distinct from AI-assisted suggestions.
-"""
 import argparse,csv,json,hashlib
 from pathlib import Path
 from collections import Counter
